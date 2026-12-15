@@ -29,6 +29,6 @@ spec:
     spec:
       containers:
         - name: fb-pod-cont
-          image: ahamadnaguri/alfuabzu:Vihaan
+          image: ahamadnaguri/alfuabzu:pyhton
           ports:
             - containerPort: 8080
