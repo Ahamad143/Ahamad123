@@ -29,6 +29,6 @@ spec:
     spec:
       containers:
         - name: fb-pod-cont
-          image: sravani2310/mcapp:latest
+          image: ahamadnaguri/alfuabzu:Vihaan
           ports:
             - containerPort: 8080
